@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  frontend:
+    build: ./frontend
+    container_name: hms-frontend
+    restart: always
+    ports:
+      - "3000:80"
